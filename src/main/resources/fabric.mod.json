@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "gojo",
+  "version": "${version}",
+  "name": "Gojo",
+  "description": "Abilities of Satoru Gojo",
+  "authors": ["me"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.gojo.GojoMod"],
+    "client": ["com.example.gojo.client.GojoModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
